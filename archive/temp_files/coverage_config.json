@@ -1,0 +1,654 @@
+{
+  "coverage_targets": {
+    "global": {
+      "target_percentage": 85.0,
+      "minimum_acceptable": 70.0,
+      "excellent_threshold": 95.0
+    },
+    "categories": {
+      "privilege": {
+        "target_percentage": 95.0,
+        "priority": 10,
+        "critical": true,
+        "description": "特权指令和模式切换"
+      },
+      "csr": {
+        "target_percentage": 90.0,
+        "priority": 9,
+        "critical": true,
+        "description": "控制状态寄存器访问"
+      },
+      "interrupt": {
+        "target_percentage": 88.0,
+        "priority": 9,
+        "critical": true,
+        "description": "中断和异常处理"
+      },
+      "memory": {
+        "target_percentage": 85.0,
+        "priority": 8,
+        "critical": true,
+        "description": "内存管理和保护"
+      },
+      "arithmetic": {
+        "target_percentage": 80.0,
+        "priority": 6,
+        "critical": false,
+        "description": "算术和逻辑运算"
+      },
+      "branch": {
+        "target_percentage": 82.0,
+        "priority": 7,
+        "critical": false,
+        "description": "分支和跳转指令"
+      },
+      "load_store": {
+        "target_percentage": 83.0,
+        "priority": 7,
+        "critical": false,
+        "description": "加载存储指令"
+      }
+    }
+  },
+  "instruction_coverage": {
+    "privilege_instructions": {
+      "ECALL": {
+        "category": "privilege",
+        "priority": 10,
+        "test_complexity": 3,
+        "modes": [
+          "M",
+          "S",
+          "U"
+        ],
+        "expected_exceptions": {
+          "M": "CAUSE_ECM",
+          "S": "CAUSE_ECS",
+          "U": "CAUSE_ECU"
+        }
+      },
+      "EBREAK": {
+        "category": "privilege",
+        "priority": 10,
+        "test_complexity": 2,
+        "modes": [
+          "M",
+          "S",
+          "U"
+        ],
+        "expected_exceptions": {
+          "M": "CAUSE_BREAKPOINT",
+          "S": "CAUSE_BREAKPOINT",
+          "U": "CAUSE_BREAKPOINT"
+        }
+      },
+      "MRET": {
+        "category": "privilege",
+        "priority": 10,
+        "test_complexity": 4,
+        "modes": [
+          "M"
+        ],
+        "prerequisites": [
+          "MEPC设置",
+          "MSTATUS.MPP设置"
+        ]
+      },
+      "SRET": {
+        "category": "privilege",
+        "priority": 9,
+        "test_complexity": 4,
+        "modes": [
+          "M",
+          "S"
+        ],
+        "prerequisites": [
+          "SEPC设置",
+          "SSTATUS.SPP设置"
+        ]
+      },
+      "WFI": {
+        "category": "privilege",
+        "priority": 8,
+        "test_complexity": 3,
+        "modes": [
+          "M",
+          "S",
+          "U"
+        ],
+        "control_bits": [
+          "MSTATUS.TW"
+        ]
+      }
+    },
+    "csr_instructions": {
+      "CSRW": {
+        "category": "csr",
+        "priority": 10,
+        "test_complexity": 2,
+        "targets": [
+          "MSTATUS",
+          "SSTATUS",
+          "MIE",
+          "SIE",
+          "MTVEC",
+          "STVEC"
+        ]
+      },
+      "CSRR": {
+        "category": "csr",
+        "priority": 10,
+        "test_complexity": 1,
+        "targets": [
+          "MSTATUS",
+          "SSTATUS",
+          "MIP",
+          "SIP",
+          "MCAUSE",
+          "SCAUSE"
+        ]
+      },
+      "CSRS": {
+        "category": "csr",
+        "priority": 9,
+        "test_complexity": 2,
+        "targets": [
+          "MSTATUS",
+          "SSTATUS",
+          "MIE",
+          "SIE"
+        ]
+      },
+      "CSRC": {
+        "category": "csr",
+        "priority": 9,
+        "test_complexity": 2,
+        "targets": [
+          "MSTATUS",
+          "SSTATUS",
+          "MIE",
+          "SIE"
+        ]
+      }
+    },
+    "memory_instructions": {
+      "SFENCE.VMA": {
+        "category": "memory",
+        "priority": 9,
+        "test_complexity": 4,
+        "variants": [
+          "无参数",
+          "指定地址",
+          "指定ASID",
+          "地址+ASID"
+        ],
+        "modes": [
+          "M",
+          "S"
+        ],
+        "control_bits": [
+          "MSTATUS.TVM"
+        ]
+      },
+      "FENCE": {
+        "category": "memory",
+        "priority": 7,
+        "test_complexity": 2,
+        "variants": [
+          "FENCE",
+          "FENCE.I"
+        ]
+      }
+    },
+    "arithmetic_instructions": {
+      "ADD": {
+        "category": "arithmetic",
+        "priority": 5,
+        "test_complexity": 1
+      },
+      "SUB": {
+        "category": "arithmetic",
+        "priority": 5,
+        "test_complexity": 1
+      },
+      "MUL": {
+        "category": "arithmetic",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "DIV": {
+        "category": "arithmetic",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "REM": {
+        "category": "arithmetic",
+        "priority": 6,
+        "test_complexity": 2
+      }
+    },
+    "branch_instructions": {
+      "BEQ": {
+        "category": "branch",
+        "priority": 7,
+        "test_complexity": 2
+      },
+      "BNE": {
+        "category": "branch",
+        "priority": 7,
+        "test_complexity": 2
+      },
+      "BLT": {
+        "category": "branch",
+        "priority": 7,
+        "test_complexity": 2
+      },
+      "BGE": {
+        "category": "branch",
+        "priority": 7,
+        "test_complexity": 2
+      },
+      "BLTU": {
+        "category": "branch",
+        "priority": 7,
+        "test_complexity": 2
+      },
+      "BGEU": {
+        "category": "branch",
+        "priority": 7,
+        "test_complexity": 2
+      }
+    },
+    "jump_instructions": {
+      "JAL": {
+        "category": "branch",
+        "priority": 7,
+        "test_complexity": 2
+      },
+      "JALR": {
+        "category": "branch",
+        "priority": 7,
+        "test_complexity": 3
+      }
+    },
+    "load_store_instructions": {
+      "LB": {
+        "category": "load_store",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "LH": {
+        "category": "load_store",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "LW": {
+        "category": "load_store",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "LD": {
+        "category": "load_store",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "LBU": {
+        "category": "load_store",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "LHU": {
+        "category": "load_store",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "LWU": {
+        "category": "load_store",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "SB": {
+        "category": "load_store",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "SH": {
+        "category": "load_store",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "SW": {
+        "category": "load_store",
+        "priority": 6,
+        "test_complexity": 2
+      },
+      "SD": {
+        "category": "load_store",
+        "priority": 6,
+        "test_complexity": 2
+      }
+    }
+  },
+  "csr_coverage": {
+    "machine_level": {
+      "MSTATUS": {
+        "priority": 10,
+        "critical_fields": [
+          "MIE",
+          "MPIE",
+          "MPP",
+          "MPRV",
+          "TW",
+          "TSR",
+          "TVM"
+        ],
+        "test_scenarios": [
+          "位设置",
+          "位清除",
+          "字段组合",
+          "特权切换"
+        ]
+      },
+      "MIE": {
+        "priority": 10,
+        "critical_fields": [
+          "MEIE",
+          "MTIE",
+          "MSIE"
+        ],
+        "test_scenarios": [
+          "使能设置",
+          "中断屏蔽",
+          "中断优先级"
+        ]
+      },
+      "MIP": {
+        "priority": 9,
+        "critical_fields": [
+          "MEIP",
+          "MTIP",
+          "MSIP"
+        ],
+        "test_scenarios": [
+          "pending状态",
+          "中断清除"
+        ]
+      },
+      "MTVEC": {
+        "priority": 9,
+        "critical_fields": [
+          "BASE",
+          "MODE"
+        ],
+        "test_scenarios": [
+          "直接模式",
+          "向量模式",
+          "地址对齐"
+        ]
+      },
+      "MEPC": {
+        "priority": 9,
+        "test_scenarios": [
+          "地址设置",
+          "自动对齐",
+          "异常返回"
+        ]
+      },
+      "MCAUSE": {
+        "priority": 9,
+        "test_scenarios": [
+          "异常原因",
+          "中断标志"
+        ]
+      },
+      "MTVAL": {
+        "priority": 8,
+        "test_scenarios": [
+          "异常值记录",
+          "地址访问错误"
+        ]
+      }
+    },
+    "supervisor_level": {
+      "SSTATUS": {
+        "priority": 9,
+        "critical_fields": [
+          "SIE",
+          "SPIE",
+          "SPP"
+        ],
+        "test_scenarios": [
+          "S模式状态",
+          "特权切换"
+        ]
+      },
+      "SIE": {
+        "priority": 9,
+        "critical_fields": [
+          "SEIE",
+          "STIE",
+          "SSIE"
+        ],
+        "test_scenarios": [
+          "S级中断使能"
+        ]
+      },
+      "SIP": {
+        "priority": 8,
+        "critical_fields": [
+          "SEIP",
+          "STIP",
+          "SSIP"
+        ],
+        "test_scenarios": [
+          "S级中断pending"
+        ]
+      },
+      "STVEC": {
+        "priority": 8,
+        "test_scenarios": [
+          "S级异常处理入口"
+        ]
+      },
+      "SEPC": {
+        "priority": 8,
+        "test_scenarios": [
+          "S级异常返回地址"
+        ]
+      },
+      "SCAUSE": {
+        "priority": 8,
+        "test_scenarios": [
+          "S级异常原因"
+        ]
+      },
+      "STVAL": {
+        "priority": 7,
+        "test_scenarios": [
+          "S级异常值"
+        ]
+      },
+      "SATP": {
+        "priority": 9,
+        "critical_fields": [
+          "MODE",
+          "ASID",
+          "PPN"
+        ],
+        "test_scenarios": [
+          "地址翻译模式",
+          "ASID管理",
+          "页表基址"
+        ]
+      }
+    },
+    "counter_csrs": {
+      "MCYCLE": {
+        "priority": 6,
+        "test_scenarios": [
+          "计数器读取",
+          "计数器递增"
+        ]
+      },
+      "MINSTRET": {
+        "priority": 6,
+        "test_scenarios": [
+          "指令计数",
+          "计数器递增"
+        ]
+      },
+      "MCOUNTEREN": {
+        "priority": 7,
+        "test_scenarios": [
+          "计数器访问控制",
+          "权限管理"
+        ]
+      },
+      "SCOUNTEREN": {
+        "priority": 6,
+        "test_scenarios": [
+          "S级计数器控制"
+        ]
+      }
+    }
+  },
+  "test_strategy": {
+    "phases": [
+      {
+        "name": "基础覆盖",
+        "description": "覆盖基本指令和CSR访问",
+        "target_coverage": 60.0,
+        "max_iterations": 5,
+        "focus_categories": [
+          "privilege",
+          "csr"
+        ],
+        "test_complexity": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "深度覆盖",
+        "description": "覆盖复杂场景和边界条件",
+        "target_coverage": 80.0,
+        "max_iterations": 8,
+        "focus_categories": [
+          "memory",
+          "interrupt"
+        ],
+        "test_complexity": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "收敛优化",
+        "description": "针对剩余未覆盖点进行优化",
+        "target_coverage": 90.0,
+        "max_iterations": 7,
+        "focus_categories": [
+          "arithmetic",
+          "branch",
+          "load_store"
+        ],
+        "test_complexity": [
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "test_templates": {
+      "simple_instruction": {
+        "complexity": 1,
+        "lines_of_code": "5-10",
+        "dependencies": "无"
+      },
+      "csr_operation": {
+        "complexity": 2,
+        "lines_of_code": "10-20",
+        "dependencies": "特权模式"
+      },
+      "privilege_transition": {
+        "complexity": 3,
+        "lines_of_code": "20-40",
+        "dependencies": "异常处理"
+      },
+      "memory_management": {
+        "complexity": 4,
+        "lines_of_code": "30-60",
+        "dependencies": "虚拟内存"
+      },
+      "complex_scenario": {
+        "complexity": 5,
+        "lines_of_code": "50-100",
+        "dependencies": "多模块集成"
+      }
+    }
+  },
+  "convergence_control": {
+    "global_params": {
+      "max_total_iterations": 20,
+      "convergence_threshold": 0.5,
+      "stagnation_limit": 3,
+      "minimum_improvement": 1.0
+    },
+    "adaptive_strategy": {
+      "enable": true,
+      "coverage_boost_threshold": 70.0,
+      "complexity_increase_threshold": 85.0,
+      "focus_shift_threshold": 5
+    },
+    "quality_control": {
+      "min_test_quality_score": 7.0,
+      "duplicate_threshold": 0.8,
+      "max_test_file_size": 10000,
+      "test_timeout": 30
+    }
+  },
+  "coverage_analysis": {
+    "metrics": {
+      "instruction_coverage": {
+        "weight": 0.4,
+        "description": "指令执行覆盖率"
+      },
+      "branch_coverage": {
+        "weight": 0.3,
+        "description": "分支覆盖率"
+      },
+      "state_coverage": {
+        "weight": 0.2,
+        "description": "处理器状态覆盖率"
+      },
+      "exception_coverage": {
+        "weight": 0.1,
+        "description": "异常路径覆盖率"
+      }
+    },
+    "analysis_depth": {
+      "instruction_level": true,
+      "function_level": true,
+      "module_level": true,
+      "system_level": false
+    },
+    "reporting": {
+      "format": [
+        "json",
+        "html"
+      ],
+      "include_trends": true,
+      "include_hotspots": true,
+      "include_recommendations": true,
+      "detail_level": "high"
+    }
+  },
+  "_readme": {
+    "description": "Spike覆盖率驱动测试收敛配置文件",
+    "version": "1.0",
+    "usage": "修改coverage_targets.global.target_percentage来设置目标覆盖率",
+    "categories": "在coverage_targets.categories中调整各类别的目标覆盖率",
+    "convergence": "在convergence_control.global_params中调整收敛参数"
+  }
+}

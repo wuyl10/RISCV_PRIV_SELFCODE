@@ -1,0 +1,11 @@
+{
+  "timestamp": "20250907_161842",
+  "test_name": "baseline",
+  "coverage_data": {},
+  "total_lines": 0,
+  "covered_lines": 0,
+  "summary": {
+    "files_analyzed": 0,
+    "coverage_percentage": 0
+  }
+}

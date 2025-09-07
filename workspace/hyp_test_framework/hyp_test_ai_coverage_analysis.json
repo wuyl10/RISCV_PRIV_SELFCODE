@@ -1,0 +1,178 @@
+{
+  "analysis_timestamp": "2025-09-07T16:32:52.670602",
+  "elf_file": "build/spike/rvh_test.elf",
+  "elf_size_bytes": 788112,
+  "ai_test_functions": {
+    "count": 22,
+    "functions": [
+      {
+        "name": "ai_test_csr_priv[...]",
+        "address": "000000008000f664",
+        "size": "388",
+        "line": "730: 000000008000f664   388 FUNC    GLOBAL DEFAULT    2 ai_test_csr_priv[...]"
+      },
+      {
+        "name": "ai_test_exceptio[...]",
+        "address": "000000008000f7e8",
+        "size": "420",
+        "line": "763: 000000008000f7e8   420 FUNC    GLOBAL DEFAULT    2 ai_test_exceptio[...]"
+      },
+      {
+        "name": "ai_test_virtual_[...]",
+        "address": "00000000800103ee",
+        "size": "486",
+        "line": "783: 00000000800103ee   486 FUNC    GLOBAL DEFAULT    2 ai_test_virtual_[...]"
+      },
+      {
+        "name": "ai_test_csr_writ[...]",
+        "address": "000000008000ff84",
+        "size": "744",
+        "line": "816: 000000008000ff84   744 FUNC    GLOBAL DEFAULT    2 ai_test_csr_writ[...]"
+      },
+      {
+        "name": "ai_test_memory_m[...]",
+        "address": "000000008000f44e",
+        "size": "200",
+        "line": "823: 000000008000f44e   200 FUNC    GLOBAL DEFAULT    2 ai_test_memory_m[...]"
+      },
+      {
+        "name": "ai_test_instruct[...]",
+        "address": "000000008000f33e",
+        "size": "272",
+        "line": "824: 000000008000f33e   272 FUNC    GLOBAL DEFAULT    2 ai_test_instruct[...]"
+      },
+      {
+        "name": "ai_test_mret_ins[...]",
+        "address": "000000008000ea18",
+        "size": "192",
+        "line": "858: 000000008000ea18   192 FUNC    GLOBAL DEFAULT    2 ai_test_mret_ins[...]"
+      },
+      {
+        "name": "ai_test_debug_tr[...]",
+        "address": "00000000800105d4",
+        "size": "530",
+        "line": "878: 00000000800105d4   530 FUNC    GLOBAL DEFAULT    2 ai_test_debug_tr[...]"
+      },
+      {
+        "name": "ai_test_exceptio[...]",
+        "address": "000000008000f220",
+        "size": "286",
+        "line": "883: 000000008000f220   286 FUNC    GLOBAL DEFAULT    2 ai_test_exceptio[...]"
+      },
+      {
+        "name": "ai_test_sfence_v[...]",
+        "address": "000000008000eb82",
+        "size": "172",
+        "line": "889: 000000008000eb82   172 FUNC    GLOBAL DEFAULT    2 ai_test_sfence_v[...]"
+      },
+      {
+        "name": "ai_test_privileg[...]",
+        "address": "000000008001026c",
+        "size": "386",
+        "line": "897: 000000008001026c   386 FUNC    GLOBAL DEFAULT    2 ai_test_privileg[...]"
+      },
+      {
+        "name": "ai_test_performa[...]",
+        "address": "000000008000fcc0",
+        "size": "318",
+        "line": "904: 000000008000fcc0   318 FUNC    GLOBAL DEFAULT    2 ai_test_performa[...]"
+      },
+      {
+        "name": "ai_test_wfi_inst[...]",
+        "address": "000000008000ec2e",
+        "size": "176",
+        "line": "923: 000000008000ec2e   176 FUNC    GLOBAL DEFAULT    2 ai_test_wfi_inst[...]"
+      },
+      {
+        "name": "ai_test_ecall_in[...]",
+        "address": "000000008000ecde",
+        "size": "238",
+        "line": "937: 000000008000ecde   238 FUNC    GLOBAL DEFAULT    2 ai_test_ecall_in[...]"
+      },
+      {
+        "name": "ai_test_mstatus_[...]",
+        "address": "000000008000f516",
+        "size": "334",
+        "line": "956: 000000008000f516   334 FUNC    GLOBAL DEFAULT    2 ai_test_mstatus_[...]"
+      },
+      {
+        "name": "ai_test_csr_acce[...]",
+        "address": "000000008000f024",
+        "size": "508",
+        "line": "963: 000000008000f024   508 FUNC    GLOBAL DEFAULT    2 ai_test_csr_acce[...]"
+      },
+      {
+        "name": "ai_test_interrup[...]",
+        "address": "000000008000fa9e",
+        "size": "546",
+        "line": "998: 000000008000fa9e   546 FUNC    GLOBAL DEFAULT    2 ai_test_interrup[...]"
+      },
+      {
+        "name": "ai_test_memory_p[...]",
+        "address": "000000008000f98c",
+        "size": "274",
+        "line": "1015: 000000008000f98c   274 FUNC    GLOBAL DEFAULT    2 ai_test_memory_p[...]"
+      },
+      {
+        "name": "ai_test_privileg[...]",
+        "address": "000000008000eece",
+        "size": "342",
+        "line": "1027: 000000008000eece   342 FUNC    GLOBAL DEFAULT    2 ai_test_privileg[...]"
+      },
+      {
+        "name": "ai_test_address_[...]",
+        "address": "000000008000fdfe",
+        "size": "390",
+        "line": "1029: 000000008000fdfe   390 FUNC    GLOBAL DEFAULT    2 ai_test_address_[...]"
+      },
+      {
+        "name": "ai_test_ebreak_i[...]",
+        "address": "000000008000edcc",
+        "size": "258",
+        "line": "1047: 000000008000edcc   258 FUNC    GLOBAL DEFAULT    2 ai_test_ebreak_i[...]"
+      },
+      {
+        "name": "ai_test_sret_ins[...]",
+        "address": "000000008000ead8",
+        "size": "170",
+        "line": "1067: 000000008000ead8   170 FUNC    GLOBAL DEFAULT    2 ai_test_sret_ins[...]"
+      }
+    ]
+  },
+  "source_files_analysis": {
+    "ai_generated_tests.c": {
+      "test_functions": [],
+      "total_lines": 23,
+      "code_lines": 15,
+      "file_size": 478
+    },
+    "ai_privileged_instruction_tests.c": {
+      "test_functions": [],
+      "total_lines": 218,
+      "code_lines": 122,
+      "file_size": 5623
+    },
+    "ai_privileged_combinations.c": {
+      "test_functions": [],
+      "total_lines": 220,
+      "code_lines": 135,
+      "file_size": 5818
+    },
+    "ai_advanced_privilege_tests.c": {
+      "test_functions": [],
+      "total_lines": 474,
+      "code_lines": 274,
+      "file_size": 13443
+    },
+    "ai_error_condition_tests.c": {
+      "test_functions": [],
+      "total_lines": 428,
+      "code_lines": 243,
+      "file_size": 12096
+    }
+  },
+  "disassembly_analysis": {
+    "functions_found": 0,
+    "total_instructions": 0
+  }
+}

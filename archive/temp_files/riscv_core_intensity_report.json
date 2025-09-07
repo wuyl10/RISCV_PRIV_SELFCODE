@@ -1,0 +1,104 @@
+{
+  "analysis_type": "RISC-V核心组件执行强度分析",
+  "total_execution_data": 7090104,
+  "total_components": 1097,
+  "categorized_components": 8,
+  "component_intensity": {
+    "原子操作": {
+      "execution_data_bytes": 374336,
+      "percentage": 5.28,
+      "intensity_level": "中等"
+    },
+    "中断系统": {
+      "execution_data_bytes": 11876,
+      "percentage": 0.17,
+      "intensity_level": "低"
+    },
+    "CSR控制状态寄存器": {
+      "execution_data_bytes": 314400,
+      "percentage": 4.43,
+      "intensity_level": "低"
+    },
+    "调试系统": {
+      "execution_data_bytes": 9308,
+      "percentage": 0.13,
+      "intensity_level": "低"
+    },
+    "内存管理单元": {
+      "execution_data_bytes": 20376,
+      "percentage": 0.29,
+      "intensity_level": "低"
+    },
+    "处理器核心": {
+      "execution_data_bytes": 66924,
+      "percentage": 0.94,
+      "intensity_level": "低"
+    },
+    "浮点单元": {
+      "execution_data_bytes": 60,
+      "percentage": 0.0,
+      "intensity_level": "低"
+    },
+    "向量处理": {
+      "execution_data_bytes": 9188,
+      "percentage": 0.13,
+      "intensity_level": "低"
+    }
+  },
+  "intensity_ranking": [
+    {
+      "rank": 1,
+      "component": "原子操作",
+      "execution_data": 374336,
+      "percentage": 5.28
+    },
+    {
+      "rank": 2,
+      "component": "CSR控制状态寄存器",
+      "execution_data": 314400,
+      "percentage": 4.43
+    },
+    {
+      "rank": 3,
+      "component": "处理器核心",
+      "execution_data": 66924,
+      "percentage": 0.94
+    },
+    {
+      "rank": 4,
+      "component": "内存管理单元",
+      "execution_data": 20376,
+      "percentage": 0.29
+    },
+    {
+      "rank": 5,
+      "component": "中断系统",
+      "execution_data": 11876,
+      "percentage": 0.17
+    },
+    {
+      "rank": 6,
+      "component": "调试系统",
+      "execution_data": 9308,
+      "percentage": 0.13
+    },
+    {
+      "rank": 7,
+      "component": "向量处理",
+      "execution_data": 9188,
+      "percentage": 0.13
+    },
+    {
+      "rank": 8,
+      "component": "浮点单元",
+      "execution_data": 60,
+      "percentage": 0.0
+    }
+  ],
+  "core_findings": [
+    "最活跃组件: 原子操作 (5.3%)",
+    "总执行数据量: 7,090,104 bytes",
+    "分析组件数量: 8 个核心组件",
+    "覆盖度评估: 优秀"
+  ]
+}

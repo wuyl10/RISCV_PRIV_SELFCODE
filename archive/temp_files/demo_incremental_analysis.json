@@ -1,0 +1,239 @@
+{
+  "test_name": "demo_enhanced_tests",
+  "timestamp": "2025-09-07T16:20:56.781899",
+  "comparison_results": {
+    "newly_covered_lines": [
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "74"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "66"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "69"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "72"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "65"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "70"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "73"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "67"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "75"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "63"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "61"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "68"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "62"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "71"
+      },
+      {
+        "file": "src/test_file1.c.gcov",
+        "line": "64"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "44"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "43"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "53"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "51"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "48"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "50"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "47"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "45"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "52"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "55"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "46"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "41"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "42"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "49"
+      },
+      {
+        "file": "src/test_file2.c.gcov",
+        "line": "54"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "44"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "34"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "39"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "40"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "36"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "43"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "50"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "47"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "32"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "41"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "42"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "49"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "35"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "37"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "38"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "45"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "46"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "33"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "31"
+      },
+      {
+        "file": "src/test_file3.c.gcov",
+        "line": "48"
+      }
+    ],
+    "still_uncovered_lines": [],
+    "regression_lines": [],
+    "coverage_improvement": {
+      "src/test_file1.c.gcov": {
+        "baseline_coverage": 60.0,
+        "current_coverage": 75.0,
+        "improvement": 15.0
+      },
+      "src/test_file2.c.gcov": {
+        "baseline_coverage": 50.0,
+        "current_coverage": 68.75,
+        "improvement": 18.75
+      },
+      "src/test_file3.c.gcov": {
+        "baseline_coverage": 25.0,
+        "current_coverage": 41.66666666666667,
+        "improvement": 16.66666666666667
+      }
+    },
+    "overall_improvement": {
+      "baseline_coverage": 43.333333333333336,
+      "current_coverage": 60.0,
+      "improvement": 16.666666666666664,
+      "newly_covered_count": 50,
+      "regression_count": 0
+    }
+  },
+  "current_coverage_data": {
+    "total_lines": 300,
+    "covered_lines": 180,
+    "coverage_percentage": 60.0
+  }
+}

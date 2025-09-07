@@ -1,0 +1,82 @@
+{
+  "timestamp": "20250907_164425",
+  "elf_file": "hyp_test_framework/build/spike/rvh_test.elf",
+  "execution_summary": {
+    "total_instructions_executed": 0,
+    "unique_addresses_executed": 0,
+    "execution_range": {
+      "min_address": "0x0",
+      "max_address": "0x0"
+    }
+  },
+  "ai_test_coverage": {
+    "ai_advanced_privilege_tests.c": {
+      "total_functions": 0,
+      "covered_functions": 0,
+      "coverage_percentage": 0,
+      "executed_functions": [],
+      "uncovered_functions": []
+    },
+    "ai_error_condition_tests.c": {
+      "total_functions": 0,
+      "covered_functions": 0,
+      "coverage_percentage": 0,
+      "executed_functions": [],
+      "uncovered_functions": []
+    },
+    "ai_privileged_instruction_tests.c": {
+      "total_functions": 0,
+      "covered_functions": 0,
+      "coverage_percentage": 0,
+      "executed_functions": [],
+      "uncovered_functions": []
+    },
+    "ai_privileged_combinations.c": {
+      "total_functions": 0,
+      "covered_functions": 0,
+      "coverage_percentage": 0,
+      "executed_functions": [],
+      "uncovered_functions": []
+    },
+    "ai_generated_tests.c": {
+      "total_functions": 0,
+      "covered_functions": 0,
+      "coverage_percentage": 0,
+      "executed_functions": [],
+      "uncovered_functions": []
+    }
+  },
+  "uncovered_functions": {},
+  "coverage_recommendations": [
+    {
+      "priority": "HIGH",
+      "file": "ai_advanced_privilege_tests.c",
+      "issue": "\u8986\u76d6\u7387\u8fc7\u4f4e (0%)",
+      "suggestion": "\u68c0\u67e5\u6d4b\u8bd5\u7528\u4f8b\u662f\u5426\u6b63\u786e\u8c03\u7528\u4e86\u6240\u6709\u6d4b\u8bd5\u51fd\u6570"
+    },
+    {
+      "priority": "HIGH",
+      "file": "ai_error_condition_tests.c",
+      "issue": "\u8986\u76d6\u7387\u8fc7\u4f4e (0%)",
+      "suggestion": "\u68c0\u67e5\u6d4b\u8bd5\u7528\u4f8b\u662f\u5426\u6b63\u786e\u8c03\u7528\u4e86\u6240\u6709\u6d4b\u8bd5\u51fd\u6570"
+    },
+    {
+      "priority": "HIGH",
+      "file": "ai_privileged_instruction_tests.c",
+      "issue": "\u8986\u76d6\u7387\u8fc7\u4f4e (0%)",
+      "suggestion": "\u68c0\u67e5\u6d4b\u8bd5\u7528\u4f8b\u662f\u5426\u6b63\u786e\u8c03\u7528\u4e86\u6240\u6709\u6d4b\u8bd5\u51fd\u6570"
+    },
+    {
+      "priority": "HIGH",
+      "file": "ai_privileged_combinations.c",
+      "issue": "\u8986\u76d6\u7387\u8fc7\u4f4e (0%)",
+      "suggestion": "\u68c0\u67e5\u6d4b\u8bd5\u7528\u4f8b\u662f\u5426\u6b63\u786e\u8c03\u7528\u4e86\u6240\u6709\u6d4b\u8bd5\u51fd\u6570"
+    },
+    {
+      "priority": "HIGH",
+      "file": "ai_generated_tests.c",
+      "issue": "\u8986\u76d6\u7387\u8fc7\u4f4e (0%)",
+      "suggestion": "\u68c0\u67e5\u6d4b\u8bd5\u7528\u4f8b\u662f\u5426\u6b63\u786e\u8c03\u7528\u4e86\u6240\u6709\u6d4b\u8bd5\u51fd\u6570"
+    }
+  ]
+}

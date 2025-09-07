@@ -1,0 +1,127 @@
+# 覆盖率分析配置
+coverage:
+  # Spike覆盖率数据路径
+  spike_data_path: "workspace/spike_coverage_data/"
+  
+  # 输出报告路径
+  output_path: "reports/coverage_reports/"
+  
+  # 风险评估阈值 (0.0-1.0)
+  risk_threshold: 0.7
+  
+  # 高风险行数阈值
+  high_risk_threshold: 1000
+  
+  # 分析模式
+  analysis_mode: "comprehensive"  # basic, comprehensive, detailed
+  
+  # 报告格式
+  report_formats: ["json", "html"]
+  
+  # 可视化选项
+  visualization:
+    enabled: true
+    chart_types: ["heatmap", "treemap", "timeline"]
+    
+# AI测试生成配置  
+ai_generation:
+  # 生成器类型
+  generator_type: "hybrid"  # rule_based, ml_based, hybrid
+  
+  # 默认测试数量
+  default_test_count: 50
+  
+  # 重点测试区域
+  focus_areas:
+    - "privilege_transitions"
+    - "csr_operations" 
+    - "memory_management"
+    - "exception_handling"
+    - "interrupt_processing"
+  
+  # 复杂度配置
+  complexity_levels:
+    basic:
+      max_instructions: 20
+      max_branches: 3
+    advanced:
+      max_instructions: 100
+      max_branches: 10
+    expert:
+      max_instructions: 500
+      max_branches: 50
+      
+  # 输出配置
+  output:
+    format: "c"  # c, asm
+    include_comments: true
+    include_assertions: true
+
+# Spike集成配置
+spike_integration:
+  # Spike可执行文件路径
+  spike_path: "spike"
+  
+  # 默认ISA配置
+  default_isa: "rv64imacfd_zicsr_zicbom"
+  
+  # 内存配置
+  memory_size: "2048MB"
+  
+  # 覆盖率收集选项
+  coverage_options:
+    line_coverage: true
+    branch_coverage: true
+    function_coverage: true
+    
+  # 运行选项
+  run_options:
+    timeout: 300  # 秒
+    max_cycles: 1000000
+    
+# HypTest框架配置
+hyptest_framework:
+  # 框架路径
+  framework_path: "workspace/hyp_test_framework/"
+  
+  # 编译配置
+  build:
+    platform: "spike"
+    toolchain: "riscv64-unknown-elf-"
+    optimization: "-O3"
+    
+  # 测试配置
+  test:
+    max_runtime: 600  # 秒
+    log_level: "INFO"
+    
+# 日志配置
+logging:
+  # 日志级别
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  
+  # 日志文件
+  file: "logs/priv_selfcode.log"
+  
+  # 控制台输出
+  console: true
+  
+  # 日志格式
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  
+# 项目路径配置
+paths:
+  # 项目根目录
+  root: "."
+  
+  # 工作区目录
+  workspace: "workspace/"
+  
+  # 报告目录
+  reports: "reports/"
+  
+  # 临时文件目录
+  temp: "temp/"
+  
+  # 归档目录
+  archive: "archive/"
